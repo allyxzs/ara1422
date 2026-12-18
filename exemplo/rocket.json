@@ -1,0 +1,19 @@
+{
+  "isp_s": 320,
+  "wet_mass_kg": 120000,
+  "dry_mass_kg": 18000,
+  "payload_kg": 6000,
+  "target_dv_m_s": 9400,
+  "stages": [
+    {
+      "isp_s": 300,
+      "wet_mass_kg": 400000,
+      "dry_mass_kg": 60000
+    },
+    {
+      "isp_s": 350,
+      "wet_mass_kg": 120000,
+      "dry_mass_kg": 18000
+    }
+  ]
+}
